@@ -32,7 +32,7 @@
   <tr>
     <td width="20%" align="center">
       <a href="https://codeposting.com">
-        <img src="https://codeposting.com/favicon-192x192-v2.png" width="100" style="border-radius: 15px;"/>
+        <img src="https://codeposting.com/Logo-192x192.png" width="100" style="border-radius: 15px;"/>
       </a>
     </td>
     <td width="80%">
