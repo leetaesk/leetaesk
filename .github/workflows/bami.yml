@@ -1,0 +1,45 @@
+name: Bami
+
+on:
+  issues:
+    types: [opened]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - run: node --test .github/bami/*.test.mjs
+
+  care:
+    if: >-
+      github.event_name == 'issues' &&
+      github.repository == 'leetaesk/leetaesk' &&
+      github.ref == 'refs/heads/main' &&
+      github.event.issue.user.type == 'User' &&
+      contains(fromJSON('["bami|feed","bami|play","bami|pet","bami|sleep","bami|water"]'), github.event.issue.title)
+    permissions:
+      contents: write
+      issues: write
+    concurrency:
+      group: bami-care
+      queue: max
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      # Fetch the latest turn after acquiring the queue, not the event's old SHA.
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+      - run: node .github/bami/run.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
