@@ -37,7 +37,7 @@ function setup(opened = issue('feed')) {
 
 for (const kind of Object.keys(actions)) {
   test(kind + ' button opens a prefilled issue and updates the shared HUD, reaction and score', async () => {
-    const button = readme.split('\n').find(line => line.includes('bami/buttons/' + kind + '.png'))
+    const button = readme.split(/<a\s+/).find(line => line.includes('bami/buttons/' + kind + '.png'))
     const url = new URL(button.match(/href="([^"]+)"/)[1].replaceAll('&amp;', '&'))
     assert.equal(url.origin + url.pathname, 'https://github.com/' + repo + '/issues/new')
     assert.equal(url.searchParams.get('title'), 'bami|' + kind)

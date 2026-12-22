@@ -35,7 +35,7 @@ function activity(turns) {
     .slice(0, 3).map((p, i) => (i + 1) + '위 ' + player(p.login) + ' ' + p.count + '회')
 
   return [
-    '**방금 다녀간 친구**　' + player(login) + '　[#' + number + '](https://github.com/' + repo + '/issues/' + number + ')',
+    '**마지막으로 다녀간 친구**　' + player(login) + '　[#' + number + '](https://github.com/' + repo + '/issues/' + number + ')',
     '<picture><img src="bami/' + kind + '.gif" width="590" alt="' + actions[kind] + '"></picture>',
     '**돌봄 순위**　' + leaders.join('　·　')
   ].join('\n\n')
@@ -116,7 +116,7 @@ export async function play(event, { github, readme, turns, apply = care, publish
       await reply(turn.at, '밤이를 돌봤어요. 프로필에 기록하고 있어요.')
     }
     const updated = [...turns, turn].sort((a, b) => a.at - b.at)
-    await publish(render(readme, updated), updated)
+    await publish(render(readme, updated), updated, number)
   }
   await reply('done', actions[kind] + '\n\n' + home + ' · 수치가 그대로라면 새로고침해 주세요.')
   await close()

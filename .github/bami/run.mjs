@@ -26,13 +26,13 @@ async function github(path, method = 'GET', payload) {
 
 const history = '.github/bami/turns.json'
 const git = (...args) => execFileSync('git', args, { stdio: 'inherit' })
-function publish(readme, turns) {
+function publish(readme, turns, number) {
   writeFileSync('README.md', readme)
   writeFileSync(history, '[\n  ' + turns.map(t => JSON.stringify(t)).join(',\n  ') + '\n]\n')
   git('add', '--', 'README.md', history)
   git('-c', 'user.name=github-actions[bot]',
       '-c', 'user.email=41898282+github-actions[bot]@users.noreply.github.com',
-      'commit', '-m', '밤이 돌봄 #' + turns.at(-1).number)
+      'commit', '-m', '밤이 돌봄 #' + number)
   git('push', 'origin', 'HEAD:main')
 }
 

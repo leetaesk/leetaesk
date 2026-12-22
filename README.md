@@ -4,17 +4,17 @@
 **태석의 방**　밤이랑 뭐 할까요?
 
 <p align="center">
-<a href="https://github.com/leetaesk/leetaesk/issues/new?title=bami%7Cfeed&amp;body=%EB%B0%A4%EC%9D%B4%EC%99%80%20%ED%95%A8%EA%BB%98%20%C2%B7%20%EB%B0%A5%20%EC%A3%BC%EA%B8%B0%0A%0A%5B%ED%83%9C%EC%84%9D%EC%9D%98%20%EB%B0%A9%EC%9C%BC%EB%A1%9C%20%EB%8F%8C%EC%95%84%EA%B0%80%EA%B8%B0%5D%28https%3A//github.com/leetaesk%29"><img src="bami/buttons/feed.png" width="19%" alt="밥 주기"></a>
-<a href="https://github.com/leetaesk/leetaesk/issues/new?title=bami%7Cplay&amp;body=%EB%B0%A4%EC%9D%B4%EC%99%80%20%ED%95%A8%EA%BB%98%20%C2%B7%20%EB%86%80%EC%95%84%20%EC%A3%BC%EA%B8%B0%0A%0A%5B%ED%83%9C%EC%84%9D%EC%9D%98%20%EB%B0%A9%EC%9C%BC%EB%A1%9C%20%EB%8F%8C%EC%95%84%EA%B0%80%EA%B8%B0%5D%28https%3A//github.com/leetaesk%29"><img src="bami/buttons/play.png" width="19%" alt="놀아 주기"></a>
-<a href="https://github.com/leetaesk/leetaesk/issues/new?title=bami%7Cpet&amp;body=%EB%B0%A4%EC%9D%B4%EC%99%80%20%ED%95%A8%EA%BB%98%20%C2%B7%20%EC%93%B0%EB%8B%A4%EB%93%AC%EA%B8%B0%0A%0A%5B%ED%83%9C%EC%84%9D%EC%9D%98%20%EB%B0%A9%EC%9C%BC%EB%A1%9C%20%EB%8F%8C%EC%95%84%EA%B0%80%EA%B8%B0%5D%28https%3A//github.com/leetaesk%29"><img src="bami/buttons/pet.png" width="19%" alt="쓰다듬기"></a>
-<a href="https://github.com/leetaesk/leetaesk/issues/new?title=bami%7Cwater&amp;body=%EB%B0%A4%EC%9D%B4%EC%99%80%20%ED%95%A8%EA%BB%98%20%C2%B7%20%EB%AC%BC%20%EC%A3%BC%EA%B8%B0%0A%0A%5B%ED%83%9C%EC%84%9D%EC%9D%98%20%EB%B0%A9%EC%9C%BC%EB%A1%9C%20%EB%8F%8C%EC%95%84%EA%B0%80%EA%B8%B0%5D%28https%3A//github.com/leetaesk%29"><img src="bami/buttons/water.png" width="19%" alt="물 주기"></a>
-<a href="https://github.com/leetaesk/leetaesk/issues/new?title=bami%7Csleep&amp;body=%EB%B0%A4%EC%9D%B4%EC%99%80%20%ED%95%A8%EA%BB%98%20%C2%B7%20%EC%9E%AC%EC%9A%B0%EA%B8%B0%0A%0A%5B%ED%83%9C%EC%84%9D%EC%9D%98%20%EB%B0%A9%EC%9C%BC%EB%A1%9C%20%EB%8F%8C%EC%95%84%EA%B0%80%EA%B8%B0%5D%28https%3A//github.com/leetaesk%29"><img src="bami/buttons/sleep.png" width="19%" alt="재우기"></a>
+<a href="https://github.com/leetaesk/leetaesk/issues/new?title=bami%7Cfeed&amp;body=%EB%B0%A4%EC%9D%B4%EC%99%80%20%ED%95%A8%EA%BB%98%20%C2%B7%20%EB%B0%A5%20%EC%A3%BC%EA%B8%B0%0A%0A%5B%ED%83%9C%EC%84%9D%EC%9D%98%20%EB%B0%A9%EC%9C%BC%EB%A1%9C%20%EB%8F%8C%EC%95%84%EA%B0%80%EA%B8%B0%5D%28https%3A//github.com/leetaesk%29"><img src="bami/buttons/feed.png" width="20%" alt="밥 주기"></a><a
+href="https://github.com/leetaesk/leetaesk/issues/new?title=bami%7Cplay&amp;body=%EB%B0%A4%EC%9D%B4%EC%99%80%20%ED%95%A8%EA%BB%98%20%C2%B7%20%EB%86%80%EC%95%84%20%EC%A3%BC%EA%B8%B0%0A%0A%5B%ED%83%9C%EC%84%9D%EC%9D%98%20%EB%B0%A9%EC%9C%BC%EB%A1%9C%20%EB%8F%8C%EC%95%84%EA%B0%80%EA%B8%B0%5D%28https%3A//github.com/leetaesk%29"><img src="bami/buttons/play.png" width="20%" alt="놀아 주기"></a><a
+href="https://github.com/leetaesk/leetaesk/issues/new?title=bami%7Cpet&amp;body=%EB%B0%A4%EC%9D%B4%EC%99%80%20%ED%95%A8%EA%BB%98%20%C2%B7%20%EC%93%B0%EB%8B%A4%EB%93%AC%EA%B8%B0%0A%0A%5B%ED%83%9C%EC%84%9D%EC%9D%98%20%EB%B0%A9%EC%9C%BC%EB%A1%9C%20%EB%8F%8C%EC%95%84%EA%B0%80%EA%B8%B0%5D%28https%3A//github.com/leetaesk%29"><img src="bami/buttons/pet.png" width="20%" alt="쓰다듬기"></a><a
+href="https://github.com/leetaesk/leetaesk/issues/new?title=bami%7Cwater&amp;body=%EB%B0%A4%EC%9D%B4%EC%99%80%20%ED%95%A8%EA%BB%98%20%C2%B7%20%EB%AC%BC%20%EC%A3%BC%EA%B8%B0%0A%0A%5B%ED%83%9C%EC%84%9D%EC%9D%98%20%EB%B0%A9%EC%9C%BC%EB%A1%9C%20%EB%8F%8C%EC%95%84%EA%B0%80%EA%B8%B0%5D%28https%3A//github.com/leetaesk%29"><img src="bami/buttons/water.png" width="20%" alt="물 주기"></a><a
+href="https://github.com/leetaesk/leetaesk/issues/new?title=bami%7Csleep&amp;body=%EB%B0%A4%EC%9D%B4%EC%99%80%20%ED%95%A8%EA%BB%98%20%C2%B7%20%EC%9E%AC%EC%9A%B0%EA%B8%B0%0A%0A%5B%ED%83%9C%EC%84%9D%EC%9D%98%20%EB%B0%A9%EC%9C%BC%EB%A1%9C%20%EB%8F%8C%EC%95%84%EA%B0%80%EA%B8%B0%5D%28https%3A//github.com/leetaesk%29"><img src="bami/buttons/sleep.png" width="20%" alt="재우기"></a>
 </p>
 
-버튼을 누르면 **공개 이슈**가 열려요. **Create**를 눌러 제출해 주세요. 밤이가 답글을 달면 돌아와서 새로고침해 보세요.
+버튼을 고른 뒤 **Create**를 눌러 공개 이슈를 보내세요. 밤이가 답하면 돌아와서 새로고침해 보세요.
 
 <!-- bami:start -->
-GitHub에서 처음으로 밤이를 돌봐 주세요. 밥을 주면 포만감이 100%로 차요.
+첫 번째로 밤이를 돌봐 주세요. 밥을 주면 포만감이 100%로 차요.
 <!-- bami:end -->
 
 <details>
